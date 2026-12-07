@@ -1,0 +1,11 @@
+# Arquivos de origem / geração local (não publicados em produção)
+_source/
+
+# Vercel CLI
+.vercel/
+
+# Sistema operacional e temporários
+.DS_Store
+Thumbs.db
+*.tmp.*
+*.log
